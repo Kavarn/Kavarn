@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Kavarn
 
-<!--
-**Kavarn/Kavarn** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am entering my second year as a BIT student at Otago Polytechnic, and I have a special passion for web and game development. I enjoy learning by building projects and experimenting with new technologies.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Currently Working On
+- The Odin Project (full-stack JavaScript)
+- Building my portfolio website to showcase projects and my learning journey
+
+---
+
+## 🛠️ Tech Stack
+I'm currently learning and building projects with:
+
+- **Languages:** C#, JavaScript, HTML, CSS
+- **Tools & Frameworks:** SvelteKit, Node.js, Git & GitHub
+- **Concepts:** Object-Oriented Programming, Version Control, Responsive Web Design
+
+---
+
+## 🎯 Goals
+- Complete The Odin Project
+- Build useful & creative portfolio projects
+- Improve my proficiency in programming languages
+
+ 
+    
